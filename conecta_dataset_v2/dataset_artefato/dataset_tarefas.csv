@@ -1,0 +1,379 @@
+task_id,titulo,tipo,responsavel,sprint,story_points,data_inicio_prevista,data_fim_prevista,data_inicio_real,data_fim_real,status,dependencias,impedimentos,mudanca_escopo,retrabalho,horas_estimadas,horas_gastas,prioridade
+TASK-001,"Setup ambiente cloud Azure (AKS, Postgres, Storage) - provisionamento",Infraestrutura,Tiago,1,3,2026-01-05,2026-01-07,2026-01-05,2026-01-07,Done,,0,Nao,Nao,14,15,Alta
+TASK-002,"Setup ambiente cloud Azure (AKS, Postgres, Storage) - hardening e seguranca",Infraestrutura,Tiago,1,1,2026-01-07,2026-01-09,2026-01-07,2026-01-09,Done,TASK-001,0,Nao,Nao,8,9,Alta
+TASK-003,"Setup ambiente cloud Azure (AKS, Postgres, Storage) - documentacao",Infraestrutura,Tiago,1,1,2026-01-09,2026-01-10,2026-01-09,2026-01-10,Done,TASK-002,0,Nao,Nao,6,6,Alta
+TASK-004,Definir arquitetura microsservicos da plataforma - implementacao,Feature,Renata,1,5,2026-01-05,2026-01-07,2026-01-05,2026-01-07,Done,,0,Nao,Nao,20,22,Critica
+TASK-005,Definir arquitetura microsservicos da plataforma - testes e validacao,Feature,Renata,1,2,2026-01-07,2026-01-09,2026-01-07,2026-01-09,Done,TASK-004,0,Nao,Nao,13,14,Critica
+TASK-006,Definir arquitetura microsservicos da plataforma - revisao e ajustes,Feature,Renata,1,1,2026-01-09,2026-01-10,2026-01-09,2026-01-10,Done,TASK-005,0,Nao,Nao,11,12,Critica
+TASK-007,Pipeline CI/CD (Azure DevOps + ACR) - provisionamento,Infraestrutura,Tiago,1,2,2026-01-10,2026-01-12,2026-01-10,2026-01-12,Done,TASK-003,0,Nao,Nao,8,9,Alta
+TASK-008,Pipeline CI/CD (Azure DevOps + ACR) - hardening e seguranca,Infraestrutura,Tiago,1,1,2026-01-12,2026-01-12,2026-01-12,2026-01-12,Done,TASK-007,0,Nao,Nao,5,5,Alta
+TASK-009,Pipeline CI/CD (Azure DevOps + ACR) - documentacao,Infraestrutura,Tiago,1,0,2026-01-12,2026-01-13,2026-01-12,2026-01-13,Done,TASK-008,0,Nao,Nao,3,4,Alta
+TASK-010,"Mapear catalogo legado (Oracle 12c, ~85K SKUs) - implementacao",Feature,Lucas,1,3,2026-01-05,2026-01-07,2026-01-05,2026-01-07,Done,,0,Nao,Nao,14,16,Critica
+TASK-011,"Mapear catalogo legado (Oracle 12c, ~85K SKUs) - testes e validacao",Feature,Lucas,1,1,2026-01-07,2026-01-09,2026-01-07,2026-01-08,Done,TASK-010,0,Nao,Nao,10,12,Critica
+TASK-012,"Mapear catalogo legado (Oracle 12c, ~85K SKUs) - revisao e ajustes",Feature,Lucas,1,1,2026-01-09,2026-01-10,2026-01-08,2026-01-09,Done,TASK-011,0,Nao,Nao,8,10,Critica
+TASK-013,Setup Next.js + design system base do e-commerce - implementacao,Feature,Marina,1,2,2026-01-06,2026-01-08,2026-01-06,2026-01-08,Done,,0,Nao,Nao,13,14,Alta
+TASK-014,Setup Next.js + design system base do e-commerce - testes e validacao,Feature,Marina,1,1,2026-01-08,2026-01-10,2026-01-08,2026-01-10,Done,TASK-013,0,Nao,Nao,8,10,Alta
+TASK-015,Setup Next.js + design system base do e-commerce - revisao e ajustes,Feature,Marina,1,0,2026-01-10,2026-01-11,2026-01-10,2026-01-11,Done,TASK-014,0,Nao,Nao,7,11,Alta
+TASK-016,Estrategia de testes automatizados - implementacao,Feature,Patricia,1,2,2026-01-06,2026-01-08,2026-01-06,2026-01-08,Done,,0,Nao,Nao,11,11,Media
+TASK-017,Estrategia de testes automatizados - testes e validacao,Feature,Patricia,1,0,2026-01-08,2026-01-09,2026-01-08,2026-01-09,Done,TASK-016,0,Nao,Nao,7,7,Media
+TASK-018,Estrategia de testes automatizados - revisao e ajustes,Feature,Patricia,1,0,2026-01-09,2026-01-10,2026-01-09,2026-01-10,Done,TASK-017,0,Nao,Nao,6,6,Media
+TASK-019,Cerimonias e backlog inicial no Jira - implementacao,Feature,Roberto,1,1,2026-01-05,2026-01-06,2026-01-05,2026-01-06,Done,,0,Nao,Nao,11,11,Media
+TASK-020,Cerimonias e backlog inicial no Jira - testes e validacao,Feature,Roberto,1,0,2026-01-06,2026-01-07,2026-01-06,2026-01-07,Done,TASK-019,0,Nao,Nao,7,7,Media
+TASK-021,Cerimonias e backlog inicial no Jira - revisao e ajustes,Feature,Roberto,1,0,2026-01-07,2026-01-08,2026-01-07,2026-01-08,Done,TASK-020,0,Nao,Nao,6,6,Media
+TASK-022,Analise base clientes legada (1.4M cadastros) - implementacao,Feature,Lucas,1,1,2026-01-10,2026-01-12,2026-01-10,2026-01-12,Done,,0,Nao,Nao,5,6,Alta
+TASK-023,Analise base clientes legada (1.4M cadastros) - testes e validacao,Feature,Lucas,1,0,2026-01-12,2026-01-13,2026-01-12,2026-01-13,Done,TASK-022,0,Nao,Nao,4,4,Alta
+TASK-024,Analise base clientes legada (1.4M cadastros) - revisao e ajustes,Feature,Lucas,1,0,2026-01-13,2026-01-14,2026-01-13,2026-01-14,Done,TASK-023,0,Nao,Nao,3,4,Alta
+TASK-025,API Gateway design e setup (Apigee) - implementacao,Feature,Renata,2,5,2026-01-19,2026-01-21,2026-01-19,2026-01-21,Done,TASK-006,0,Nao,Nao,20,22,Critica
+TASK-026,API Gateway design e setup (Apigee) - testes e validacao,Feature,Renata,2,2,2026-01-21,2026-01-23,2026-01-21,2026-01-23,Done,TASK-025,0,Nao,Nao,13,15,Critica
+TASK-027,API Gateway design e setup (Apigee) - revisao e ajustes,Feature,Renata,2,1,2026-01-23,2026-01-24,2026-01-23,2026-01-24,Done,TASK-026,0,Nao,Nao,11,12,Critica
+TASK-028,Servico de autenticacao (OIDC + JWT) - implementacao,Feature,Tiago,2,3,2026-01-19,2026-01-21,2026-01-19,2026-01-21,Done,TASK-027,0,Nao,Nao,13,12,Alta
+TASK-029,Servico de autenticacao (OIDC + JWT) - testes e validacao,Feature,Tiago,2,1,2026-01-21,2026-01-23,2026-01-21,2026-01-23,Done,TASK-028,0,Nao,Nao,8,9,Alta
+TASK-030,Servico de autenticacao (OIDC + JWT) - revisao e ajustes,Feature,Tiago,2,1,2026-01-23,2026-01-24,2026-01-23,2026-01-24,Done,TASK-029,0,Nao,Nao,7,8,Alta
+TASK-031,Servico de catalogo (read API) - implementacao,Feature,Tiago,2,3,2026-01-24,2026-01-26,2026-01-24,2026-01-26,Done,TASK-027,0,Nao,Nao,11,12,Alta
+TASK-032,Servico de catalogo (read API) - testes e validacao,Feature,Tiago,2,1,2026-01-26,2026-01-28,2026-01-26,2026-01-28,Done,TASK-031,0,Nao,Nao,7,9,Alta
+TASK-033,Servico de catalogo (read API) - revisao e ajustes,Feature,Tiago,2,1,2026-01-28,2026-01-29,2026-01-28,2026-01-29,Done,TASK-032,0,Nao,Nao,6,7,Alta
+TASK-034,Home + listagem de produtos (web) - implementacao,Feature,Marina,2,2,2026-01-19,2026-01-21,2026-01-19,2026-01-21,Done,TASK-015,0,Nao,Nao,13,14,Alta
+TASK-035,Home + listagem de produtos (web) - testes e validacao,Feature,Marina,2,1,2026-01-21,2026-01-23,2026-01-21,2026-01-23,Done,TASK-034,0,Nao,Nao,8,10,Alta
+TASK-036,Home + listagem de produtos (web) - revisao e ajustes,Feature,Marina,2,0,2026-01-23,2026-01-24,2026-01-23,2026-01-24,Done,TASK-035,0,Nao,Nao,7,8,Alta
+TASK-037,ETL inicial catalogo SKU (lote dev) - ETL principal,Migracao,Lucas,2,3,2026-01-20,2026-01-22,2026-01-20,2026-01-22,Done,TASK-012,0,Nao,Nao,16,18,Alta
+TASK-038,ETL inicial catalogo SKU (lote dev) - validacao de dados,Migracao,Lucas,2,1,2026-01-22,2026-01-24,2026-01-22,2026-01-24,Done,TASK-037,1,Nao,Nao,10,11,Alta
+TASK-039,ETL inicial catalogo SKU (lote dev) - plano de rollback,Migracao,Lucas,2,1,2026-01-24,2026-01-25,2026-01-24,2026-01-25,Done,TASK-038,0,Nao,Nao,6,7,Alta
+TASK-040,Testes unitarios de auth - implementacao,Feature,Patricia,2,2,2026-01-24,2026-01-25,2026-01-24,2026-01-26,Done,TASK-030,0,Nao,Nao,9,9,Media
+TASK-041,Testes unitarios de auth - testes e validacao,Feature,Patricia,2,0,2026-01-25,2026-01-26,2026-01-26,2026-01-27,Done,TASK-040,0,Nao,Nao,5,7,Media
+TASK-042,Testes unitarios de auth - revisao e ajustes,Feature,Patricia,2,0,2026-01-26,2026-01-27,2026-01-27,2026-01-28,Done,TASK-041,0,Nao,Nao,4,9,Media
+TASK-043,Plano de migracao base clientes (3 lotes) - ETL principal,Migracao,Lucas,2,1,2026-01-25,2026-01-27,2026-01-25,2026-01-27,Done,TASK-024,0,Nao,Nao,6,4,Alta
+TASK-044,Plano de migracao base clientes (3 lotes) - validacao de dados,Migracao,Lucas,2,0,2026-01-27,2026-01-28,2026-01-27,2026-01-27,Done,TASK-043,0,Nao,Nao,4,3,Alta
+TASK-045,Plano de migracao base clientes (3 lotes) - plano de rollback,Migracao,Lucas,2,0,2026-01-28,2026-01-29,2026-01-27,2026-01-28,Done,TASK-044,0,Nao,Nao,2,2,Alta
+TASK-046,Refinamento de backlog + roadmap visual - implementacao,Feature,Roberto,2,1,2026-01-19,2026-01-21,2026-01-19,2026-01-21,Done,,0,Nao,Nao,13,13,Media
+TASK-047,Refinamento de backlog + roadmap visual - testes e validacao,Feature,Roberto,2,0,2026-01-21,2026-01-22,2026-01-21,2026-01-22,Done,TASK-046,0,Nao,Nao,8,8,Media
+TASK-048,Refinamento de backlog + roadmap visual - revisao e ajustes,Feature,Roberto,2,0,2026-01-22,2026-01-23,2026-01-22,2026-01-23,Done,TASK-047,0,Nao,Nao,7,7,Media
+TASK-049,Migracao lote 1 - 30K SKUs + descoberta de 18% duplicidade - ETL principal,Migracao,Lucas,3,5,2026-02-02,2026-02-05,2026-02-03,2026-02-07,Done,TASK-039,0,Nao,Nao,28,35,Critica
+TASK-050,Migracao lote 1 - 30K SKUs + descoberta de 18% duplicidade - validacao de dados,Migracao,Lucas,3,2,2026-02-05,2026-02-07,2026-02-07,2026-02-09,Done,TASK-049,2,Nao,Nao,17,21,Critica
+TASK-051,Migracao lote 1 - 30K SKUs + descoberta de 18% duplicidade - plano de rollback,Migracao,Lucas,3,1,2026-02-07,2026-02-08,2026-02-09,2026-02-11,Done,TASK-050,0,Nao,Nao,11,14,Critica
+TASK-052,Integracao SAP - estoque (read-only) - desenvolvimento,Integracao,Renata,3,3,2026-02-02,2026-02-05,2026-02-03,2026-02-05,Done,TASK-027,0,Nao,Nao,16,17,Critica
+TASK-053,Integracao SAP - estoque (read-only) - testes de integracao,Integracao,Renata,3,1,2026-02-05,2026-02-06,2026-02-05,2026-02-07,Done,TASK-052,1,Nao,Nao,11,11,Critica
+TASK-054,Integracao SAP - estoque (read-only) - monitoria e alarmes,Integracao,Renata,3,1,2026-02-06,2026-02-08,2026-02-07,2026-02-08,Done,TASK-053,0,Nao,Nao,9,9,Critica
+TASK-055,Servico de carrinho de compras - implementacao,Feature,Tiago,3,3,2026-02-02,2026-02-04,2026-02-02,2026-02-04,Done,TASK-027,0,Nao,Nao,11,12,Alta
+TASK-056,Servico de carrinho de compras - testes e validacao,Feature,Tiago,3,1,2026-02-04,2026-02-06,2026-02-04,2026-02-06,Done,TASK-055,0,Nao,Nao,7,8,Alta
+TASK-057,Servico de carrinho de compras - revisao e ajustes,Feature,Tiago,3,1,2026-02-06,2026-02-07,2026-02-06,2026-02-07,Done,TASK-056,0,Nao,Nao,6,6,Alta
+TASK-058,Tela de produto + componente carrinho (web) - implementacao,Feature,Marina,3,3,2026-02-02,2026-02-04,2026-02-02,2026-02-04,Done,TASK-036,0,Nao,Nao,11,13,Alta
+TASK-059,Tela de produto + componente carrinho (web) - testes e validacao,Feature,Marina,3,1,2026-02-04,2026-02-06,2026-02-04,2026-02-06,Done,TASK-058,0,Nao,Nao,7,8,Alta
+TASK-060,Tela de produto + componente carrinho (web) - revisao e ajustes,Feature,Marina,3,1,2026-02-06,2026-02-07,2026-02-06,2026-02-07,Done,TASK-059,0,Nao,Nao,6,7,Alta
+TASK-061,Testes de integracao SAP estoque - implementacao,Feature,Patricia,3,2,2026-02-07,2026-02-09,2026-02-07,2026-02-09,Done,TASK-051,0,Nao,Nao,11,13,Media
+TASK-062,Testes de integracao SAP estoque - testes e validacao,Feature,Patricia,3,0,2026-02-09,2026-02-10,2026-02-09,2026-02-10,Done,TASK-061,0,Nao,Nao,7,8,Media
+TASK-063,Testes de integracao SAP estoque - revisao e ajustes,Feature,Patricia,3,0,2026-02-10,2026-02-11,2026-02-10,2026-02-11,Done,TASK-062,0,Nao,Nao,6,7,Media
+TASK-064,Servico de busca (OpenSearch) - implementacao,Feature,Tiago,3,2,2026-02-07,2026-02-09,2026-02-07,2026-02-10,Done,TASK-033,0,Nao,Nao,11,12,Alta
+TASK-065,Servico de busca (OpenSearch) - testes e validacao,Feature,Tiago,3,1,2026-02-09,2026-02-11,2026-02-10,2026-02-11,Done,TASK-064,0,Nao,Nao,7,8,Alta
+TASK-066,Servico de busca (OpenSearch) - revisao e ajustes,Feature,Tiago,3,0,2026-02-11,2026-02-12,2026-02-11,2026-02-13,Done,TASK-065,0,Nao,Nao,6,6,Alta
+TASK-067,Setup app mobile (React Native) - implementacao,Feature,Marina,3,2,2026-02-07,2026-02-09,2026-02-07,2026-02-09,Done,,0,Nao,Nao,11,13,Alta
+TASK-068,Setup app mobile (React Native) - testes e validacao,Feature,Marina,3,1,2026-02-09,2026-02-10,2026-02-09,2026-02-10,Done,TASK-067,0,Nao,Nao,7,8,Alta
+TASK-069,Setup app mobile (React Native) - revisao e ajustes,Feature,Marina,3,0,2026-02-10,2026-02-11,2026-02-10,2026-02-11,Done,TASK-068,0,Nao,Nao,6,7,Alta
+TASK-070,Atas e alinhamento com diretores - implementacao,Feature,Roberto,3,1,2026-02-02,2026-02-04,2026-02-02,2026-02-04,Done,,0,Nao,Nao,14,17,Media
+TASK-071,Atas e alinhamento com diretores - testes e validacao,Feature,Roberto,3,0,2026-02-04,2026-02-05,2026-02-04,2026-02-05,Done,TASK-070,0,Nao,Nao,10,10,Media
+TASK-072,Atas e alinhamento com diretores - revisao e ajustes,Feature,Roberto,3,0,2026-02-05,2026-02-06,2026-02-05,2026-02-06,Done,TASK-071,0,Nao,Nao,8,8,Media
+TASK-073,Migracao lote 2 + tratamento duplicidades - ETL principal,Migracao,Lucas,4,5,2026-02-16,2026-02-20,2026-02-18,2026-02-24,Done,TASK-060;TASK-051;TASK-012,1,Nao,Sim,32,44,Critica
+TASK-074,Migracao lote 2 + tratamento duplicidades - validacao de dados,Migracao,Lucas,4,2,2026-02-20,2026-02-22,2026-02-24,2026-02-27,Done,TASK-073,1,Nao,Sim,19,26,Critica
+TASK-075,Migracao lote 2 + tratamento duplicidades - plano de rollback,Migracao,Lucas,4,1,2026-02-22,2026-02-24,2026-02-27,2026-03-01,Done,TASK-074,1,Nao,Sim,13,18,Critica
+TASK-076,Integracao gateway de pagamento (Cielo V2) - desenvolvimento,Integracao,Renata,4,3,2026-02-16,2026-02-19,2026-02-17,2026-02-20,Done,TASK-051,0,Nao,Nao,14,17,Critica
+TASK-077,Integracao gateway de pagamento (Cielo V2) - testes de integracao,Integracao,Renata,4,1,2026-02-19,2026-02-20,2026-02-20,2026-02-21,Done,TASK-076,1,Nao,Nao,10,11,Critica
+TASK-078,Integracao gateway de pagamento (Cielo V2) - monitoria e alarmes,Integracao,Renata,4,1,2026-02-20,2026-02-22,2026-02-21,2026-02-23,Done,TASK-077,0,Nao,Nao,8,10,Critica
+TASK-079,Servico de checkout (orquestracao) - implementacao,Feature,Tiago,4,3,2026-02-16,2026-02-18,2026-02-16,2026-02-19,Done,TASK-075,0,Nao,Nao,13,14,Critica
+TASK-080,Servico de checkout (orquestracao) - testes e validacao,Feature,Tiago,4,1,2026-02-18,2026-02-20,2026-02-19,2026-02-20,Done,TASK-079,0,Nao,Nao,8,10,Critica
+TASK-081,Servico de checkout (orquestracao) - revisao e ajustes,Feature,Tiago,4,1,2026-02-20,2026-02-21,2026-02-20,2026-02-22,Done,TASK-080,0,Nao,Nao,7,8,Critica
+TASK-082,Fluxo de checkout web (4 etapas) - implementacao,Feature,Marina,4,2,2026-02-16,2026-02-18,2026-02-16,2026-02-19,Done,TASK-075,0,Nao,Nao,14,17,Critica
+TASK-083,Fluxo de checkout web (4 etapas) - testes e validacao,Feature,Marina,4,1,2026-02-18,2026-02-20,2026-02-19,2026-02-20,Done,TASK-082,1,Nao,Nao,10,11,Critica
+TASK-084,Fluxo de checkout web (4 etapas) - revisao e ajustes,Feature,Marina,4,0,2026-02-20,2026-02-21,2026-02-20,2026-02-22,Done,TASK-083,0,Nao,Nao,8,10,Critica
+TASK-085,Testes de regressao iniciais (Cypress) - implementacao,Feature,Patricia,4,2,2026-02-21,2026-02-23,2026-02-21,2026-02-24,Done,,0,Nao,Nao,13,14,Media
+TASK-086,Testes de regressao iniciais (Cypress) - testes e validacao,Feature,Patricia,4,0,2026-02-23,2026-02-24,2026-02-24,2026-02-25,Done,TASK-085,0,Nao,Nao,8,10,Media
+TASK-087,Testes de regressao iniciais (Cypress) - revisao e ajustes,Feature,Patricia,4,0,2026-02-24,2026-02-25,2026-02-25,2026-02-27,Done,TASK-086,0,Nao,Nao,7,8,Media
+TASK-088,Tela de produto - app mobile - implementacao,Feature,Marina,4,1,2026-02-21,2026-02-23,2026-02-21,2026-02-23,Done,TASK-069,0,Nao,Nao,7,9,Alta
+TASK-089,Tela de produto - app mobile - testes e validacao,Feature,Marina,4,0,2026-02-23,2026-02-24,2026-02-23,2026-02-24,Done,TASK-088,0,Nao,Nao,5,5,Alta
+TASK-090,Tela de produto - app mobile - revisao e ajustes,Feature,Marina,4,0,2026-02-24,2026-02-25,2026-02-24,2026-02-25,Done,TASK-089,0,Nao,Nao,4,4,Alta
+TASK-091,Refinamento + planning sprint 5 - implementacao,Feature,Roberto,4,1,2026-02-16,2026-02-18,2026-02-16,2026-02-18,Done,,0,Nao,Nao,14,17,Media
+TASK-092,Refinamento + planning sprint 5 - testes e validacao,Feature,Roberto,4,0,2026-02-18,2026-02-19,2026-02-18,2026-02-19,Done,TASK-091,0,Nao,Nao,10,10,Media
+TASK-093,Refinamento + planning sprint 5 - revisao e ajustes,Feature,Roberto,4,0,2026-02-19,2026-02-20,2026-02-19,2026-02-20,Done,TASK-092,0,Nao,Nao,8,8,Media
+TASK-094,Pagina de busca + filtros (web) - implementacao,Feature,Tiago,4,1,2026-02-21,2026-02-23,2026-02-21,2026-02-23,Done,TASK-066,0,Nao,Nao,7,9,Media
+TASK-095,Pagina de busca + filtros (web) - testes e validacao,Feature,Tiago,4,0,2026-02-23,2026-02-24,2026-02-23,2026-02-24,Done,TASK-094,1,Nao,Nao,5,7,Media
+TASK-096,Pagina de busca + filtros (web) - revisao e ajustes,Feature,Tiago,4,0,2026-02-24,2026-02-25,2026-02-24,2026-02-25,Done,TASK-095,0,Nao,Nao,4,6,Media
+TASK-097,Migracao lote 3 - revisao manual (continua) - ETL principal,Migracao,Lucas,5,3,2026-03-02,2026-03-05,2026-03-03,2026-03-07,Done,TASK-075,0,Nao,Sim,24,34,Critica
+TASK-098,Migracao lote 3 - revisao manual (continua) - validacao de dados,Migracao,Lucas,5,1,2026-03-05,2026-03-07,2026-03-07,2026-03-09,Done,TASK-097,2,Nao,Sim,14,19,Critica
+TASK-099,Migracao lote 3 - revisao manual (continua) - plano de rollback,Migracao,Lucas,5,1,2026-03-07,2026-03-08,2026-03-09,2026-03-11,Done,TASK-098,0,Nao,Sim,10,13,Critica
+TASK-100,Integracao antifraude (ClearSale) - desenvolvimento,Integracao,Renata,5,3,2026-03-02,2026-03-05,2026-03-03,2026-03-07,Done,TASK-078,0,Nao,Nao,16,19,Critica
+TASK-101,Integracao antifraude (ClearSale) - testes de integracao,Integracao,Renata,5,1,2026-03-05,2026-03-07,2026-03-07,2026-03-09,Done,TASK-100,1,Nao,Nao,11,13,Critica
+TASK-102,Integracao antifraude (ClearSale) - monitoria e alarmes,Integracao,Renata,5,1,2026-03-07,2026-03-09,2026-03-09,2026-03-11,Done,TASK-101,0,Nao,Nao,9,11,Critica
+TASK-103,App mobile - listagem e busca - implementacao,Feature,Marina,5,3,2026-03-02,2026-03-04,2026-03-02,2026-03-05,Done,TASK-069,0,Nao,Nao,16,20,Alta
+TASK-104,App mobile - listagem e busca - testes e validacao,Feature,Marina,5,1,2026-03-04,2026-03-06,2026-03-05,2026-03-06,Done,TASK-103,0,Nao,Nao,11,13,Alta
+TASK-105,App mobile - listagem e busca - revisao e ajustes,Feature,Marina,5,1,2026-03-06,2026-03-07,2026-03-06,2026-03-08,Done,TASK-104,0,Nao,Nao,9,11,Alta
+TASK-106,Servico de promocoes (cupom + frete gratis) - implementacao,Feature,Tiago,5,2,2026-03-02,2026-03-04,2026-03-02,2026-03-04,Done,TASK-075,0,Nao,Nao,11,14,Alta
+TASK-107,Servico de promocoes (cupom + frete gratis) - testes e validacao,Feature,Tiago,5,1,2026-03-04,2026-03-06,2026-03-04,2026-03-06,Done,TASK-106,1,Nao,Nao,7,10,Alta
+TASK-108,Servico de promocoes (cupom + frete gratis) - revisao e ajustes,Feature,Tiago,5,0,2026-03-06,2026-03-07,2026-03-06,2026-03-07,Done,TASK-107,0,Nao,Nao,6,8,Alta
+TASK-109,Testes de carga inicial (k6) - implementacao,Feature,Patricia,5,2,2026-03-06,2026-03-08,2026-03-06,2026-03-09,Done,,0,Nao,Nao,16,19,Alta
+TASK-110,Testes de carga inicial (k6) - testes e validacao,Feature,Patricia,5,1,2026-03-08,2026-03-10,2026-03-09,2026-03-10,Done,TASK-109,1,Nao,Nao,11,13,Alta
+TASK-111,Testes de carga inicial (k6) - revisao e ajustes,Feature,Patricia,5,0,2026-03-10,2026-03-11,2026-03-10,2026-03-12,Done,TASK-110,0,Nao,Nao,9,10,Alta
+TASK-112,Ritual com sponsor + roadmap revisado - implementacao,Feature,Roberto,5,1,2026-03-02,2026-03-04,2026-03-02,2026-03-04,Done,,0,Nao,Nao,14,16,Media
+TASK-113,Ritual com sponsor + roadmap revisado - testes e validacao,Feature,Roberto,5,0,2026-03-04,2026-03-05,2026-03-04,2026-03-05,Done,TASK-112,0,Nao,Nao,10,11,Media
+TASK-114,Ritual com sponsor + roadmap revisado - revisao e ajustes,Feature,Roberto,5,0,2026-03-05,2026-03-06,2026-03-05,2026-03-06,Done,TASK-113,0,Nao,Nao,8,9,Media
+TASK-115,Telemetria de erros (Sentry) - provisionamento,Infraestrutura,Tiago,5,1,2026-03-02,2026-03-04,2026-03-02,2026-03-04,Done,,0,Nao,Nao,8,9,Media
+TASK-116,Telemetria de erros (Sentry) - hardening e seguranca,Infraestrutura,Tiago,5,0,2026-03-04,2026-03-04,2026-03-04,2026-03-04,Done,TASK-115,0,Nao,Nao,5,5,Media
+TASK-117,Telemetria de erros (Sentry) - documentacao,Infraestrutura,Tiago,5,0,2026-03-04,2026-03-05,2026-03-04,2026-03-05,Done,TASK-116,0,Nao,Nao,3,4,Media
+TASK-118,Webhooks de pedido (event sourcing) - implementacao,Feature,Tiago,5,1,2026-03-07,2026-03-09,2026-03-07,2026-03-09,Done,TASK-075,0,Nao,Nao,5,6,Media
+TASK-119,Webhooks de pedido (event sourcing) - testes e validacao,Feature,Tiago,5,0,2026-03-09,2026-03-10,2026-03-09,2026-03-10,Done,TASK-118,0,Nao,Nao,4,4,Media
+TASK-120,Webhooks de pedido (event sourcing) - revisao e ajustes,Feature,Tiago,5,0,2026-03-10,2026-03-11,2026-03-10,2026-03-11,Done,TASK-119,0,Nao,Nao,3,4,Media
+TASK-121,Banner de campanha sazonal no app (Beatriz/Mkt) - implementacao,Feature,Marina,5,2,2026-03-08,2026-03-10,2026-03-08,2026-03-10,Done,TASK-069,0,Sim,Nao,7,9,Media
+TASK-122,Banner de campanha sazonal no app (Beatriz/Mkt) - testes e validacao,Feature,Marina,5,0,2026-03-10,2026-03-11,2026-03-10,2026-03-12,Done,TASK-121,0,Sim,Nao,5,6,Media
+TASK-123,Banner de campanha sazonal no app (Beatriz/Mkt) - revisao e ajustes,Feature,Marina,5,0,2026-03-11,2026-03-12,2026-03-12,2026-03-13,Done,TASK-122,0,Sim,Nao,4,5,Media
+TASK-124,Programa de cashback no app (Beatriz/Mkt) - implementacao,Feature,Marina,5,1,2026-03-09,2026-03-10,2026-03-09,2026-03-11,Done,,0,Sim,Nao,5,7,Media
+TASK-125,Programa de cashback no app (Beatriz/Mkt) - testes e validacao,Feature,Marina,5,0,2026-03-10,2026-03-11,2026-03-11,2026-03-12,Done,TASK-124,0,Sim,Nao,4,5,Media
+TASK-126,Programa de cashback no app (Beatriz/Mkt) - revisao e ajustes,Feature,Marina,5,0,2026-03-11,2026-03-12,2026-03-12,2026-03-13,Done,TASK-125,0,Sim,Nao,3,4,Media
+TASK-127,Wishlist no produto web (Carlos/E-com) - implementacao,Feature,Marina,5,1,2026-03-09,2026-03-10,2026-03-09,2026-03-11,Done,TASK-036,0,Sim,Nao,5,5,Baixa
+TASK-128,Wishlist no produto web (Carlos/E-com) - testes e validacao,Feature,Marina,5,0,2026-03-10,2026-03-11,2026-03-11,2026-03-12,Done,TASK-127,0,Sim,Nao,4,4,Baixa
+TASK-129,Wishlist no produto web (Carlos/E-com) - revisao e ajustes,Feature,Marina,5,0,2026-03-11,2026-03-12,2026-03-12,2026-03-13,Done,TASK-128,0,Sim,Nao,3,4,Baixa
+TASK-130,Migracao base clientes lote 1 (500K) - ETL principal,Migracao,Lucas,6,3,2026-03-16,2026-03-20,2026-03-18,2026-03-22,Done,TASK-087,0,Nao,Sim,20,26,Critica
+TASK-131,Migracao base clientes lote 1 (500K) - validacao de dados,Migracao,Lucas,6,1,2026-03-20,2026-03-22,2026-03-22,2026-03-24,Done,TASK-130,2,Nao,Sim,12,16,Critica
+TASK-132,Migracao base clientes lote 1 (500K) - plano de rollback,Migracao,Lucas,6,1,2026-03-22,2026-03-23,2026-03-24,2026-03-26,Done,TASK-131,0,Nao,Sim,8,13,Critica
+TASK-133,API click & collect (retire em loja) - desenvolvimento,Integracao,Renata,6,3,2026-03-16,2026-03-19,2026-03-17,2026-03-20,Done,TASK-114,0,Nao,Nao,16,19,Critica
+TASK-134,API click & collect (retire em loja) - testes de integracao,Integracao,Renata,6,1,2026-03-19,2026-03-20,2026-03-20,2026-03-22,Done,TASK-133,2,Nao,Nao,11,13,Critica
+TASK-135,API click & collect (retire em loja) - monitoria e alarmes,Integracao,Renata,6,1,2026-03-20,2026-03-22,2026-03-22,2026-03-24,Done,TASK-134,0,Nao,Nao,9,10,Critica
+TASK-136,App mobile - fluxo de checkout completo - implementacao,Feature,Marina,6,3,2026-03-16,2026-03-18,2026-03-16,2026-03-19,Done,TASK-081;TASK-084;TASK-057,0,Nao,Nao,14,20,Critica
+TASK-137,App mobile - fluxo de checkout completo - testes e validacao,Feature,Marina,6,1,2026-03-18,2026-03-20,2026-03-19,2026-03-21,Done,TASK-136,1,Nao,Nao,10,13,Critica
+TASK-138,App mobile - fluxo de checkout completo - revisao e ajustes,Feature,Marina,6,1,2026-03-20,2026-03-21,2026-03-21,2026-03-23,Done,TASK-137,0,Nao,Nao,8,11,Critica
+TASK-139,Servico de pedido (emissao + tracking) - implementacao,Feature,Tiago,6,2,2026-03-16,2026-03-18,2026-03-16,2026-03-19,Done,TASK-078,0,Nao,Nao,11,13,Alta
+TASK-140,Servico de pedido (emissao + tracking) - testes e validacao,Feature,Tiago,6,1,2026-03-18,2026-03-20,2026-03-19,2026-03-20,Done,TASK-139,1,Nao,Nao,7,8,Alta
+TASK-141,Servico de pedido (emissao + tracking) - revisao e ajustes,Feature,Tiago,6,0,2026-03-20,2026-03-21,2026-03-20,2026-03-22,Done,TASK-140,0,Nao,Nao,6,7,Alta
+TASK-142,Bug fixes integracao SAP (timeouts intermitentes) - diagnostico de causa raiz,Bug,Patricia,6,1,2026-03-21,2026-03-22,2026-03-21,2026-03-23,Done,TASK-051,0,Nao,Sim,9,11,Alta
+TASK-143,Bug fixes integracao SAP (timeouts intermitentes) - correcao,Bug,Patricia,6,0,2026-03-22,2026-03-24,2026-03-23,2026-03-25,Done,TASK-142,1,Nao,Sim,11,14,Alta
+TASK-144,Bug fixes integracao SAP (timeouts intermitentes) - teste de regressao,Bug,Patricia,6,0,2026-03-24,2026-03-25,2026-03-25,2026-03-26,Done,TASK-143,0,Nao,Sim,8,11,Alta
+TASK-145,Retrospectiva + tentativa de mediacao Beatriz/Carlos - implementacao,Feature,Roberto,6,1,2026-03-16,2026-03-18,2026-03-16,2026-03-18,Done,,0,Nao,Nao,18,20,Alta
+TASK-146,Retrospectiva + tentativa de mediacao Beatriz/Carlos - testes e validacao,Feature,Roberto,6,0,2026-03-18,2026-03-19,2026-03-18,2026-03-19,Done,TASK-145,0,Nao,Nao,12,14,Alta
+TASK-147,Retrospectiva + tentativa de mediacao Beatriz/Carlos - revisao e ajustes,Feature,Roberto,6,0,2026-03-19,2026-03-20,2026-03-19,2026-03-20,Done,TASK-146,0,Nao,Nao,10,12,Alta
+TASK-148,Pagina minha conta - pedidos (web) - implementacao,Feature,Marina,6,1,2026-03-21,2026-03-23,2026-03-21,2026-03-23,Done,TASK-126,0,Nao,Nao,7,7,Media
+TASK-149,Pagina minha conta - pedidos (web) - testes e validacao,Feature,Marina,6,0,2026-03-23,2026-03-24,2026-03-23,2026-03-25,Done,TASK-148,0,Nao,Nao,5,6,Media
+TASK-150,Pagina minha conta - pedidos (web) - revisao e ajustes,Feature,Marina,6,0,2026-03-24,2026-03-25,2026-03-25,2026-03-26,Done,TASK-149,0,Nao,Nao,4,5,Media
+TASK-151,Cache (Redis) catalogo + busca - provisionamento,Infraestrutura,Tiago,6,1,2026-03-21,2026-03-23,2026-03-21,2026-03-23,Done,TASK-066,0,Nao,Nao,8,9,Alta
+TASK-152,Cache (Redis) catalogo + busca - hardening e seguranca,Infraestrutura,Tiago,6,0,2026-03-23,2026-03-24,2026-03-23,2026-03-25,Done,TASK-151,0,Nao,Nao,5,5,Alta
+TASK-153,Cache (Redis) catalogo + busca - documentacao,Infraestrutura,Tiago,6,0,2026-03-24,2026-03-25,2026-03-25,2026-03-26,Done,TASK-152,0,Nao,Nao,3,2,Alta
+TASK-154,Notificacoes push (Firebase) - app (Beatriz/Mkt) - implementacao,Feature,Marina,6,1,2026-03-22,2026-03-24,2026-03-22,2026-03-25,Done,,0,Sim,Nao,5,9,Media
+TASK-155,Notificacoes push (Firebase) - app (Beatriz/Mkt) - testes e validacao,Feature,Marina,6,0,2026-03-24,2026-03-25,2026-03-25,2026-03-26,Done,TASK-154,1,Sim,Nao,4,5,Media
+TASK-156,Notificacoes push (Firebase) - app (Beatriz/Mkt) - revisao e ajustes,Feature,Marina,6,0,2026-03-25,2026-03-26,2026-03-26,2026-03-28,Done,TASK-155,0,Sim,Nao,3,4,Media
+TASK-157,Tela de cupons no app (Beatriz/Mkt) - implementacao,Feature,Marina,6,1,2026-03-22,2026-03-23,2026-03-22,2026-03-24,Done,TASK-111,0,Sim,Nao,5,7,Media
+TASK-158,Tela de cupons no app (Beatriz/Mkt) - testes e validacao,Feature,Marina,6,0,2026-03-23,2026-03-24,2026-03-24,2026-03-26,Done,TASK-157,0,Sim,Nao,3,5,Media
+TASK-159,Tela de cupons no app (Beatriz/Mkt) - revisao e ajustes,Feature,Marina,6,0,2026-03-24,2026-03-25,2026-03-26,2026-03-27,Done,TASK-158,0,Sim,Nao,2,4,Media
+TASK-160,Pixel Meta Ads + GA4 (Beatriz/Mkt) - implementacao,Feature,Marina,6,1,2026-03-23,2026-03-24,2026-03-23,2026-03-25,Done,,0,Sim,Nao,4,5,Baixa
+TASK-161,Pixel Meta Ads + GA4 (Beatriz/Mkt) - testes e validacao,Feature,Marina,6,0,2026-03-24,2026-03-25,2026-03-25,2026-03-26,Done,TASK-160,0,Sim,Nao,2,4,Baixa
+TASK-162,Pixel Meta Ads + GA4 (Beatriz/Mkt) - revisao e ajustes,Feature,Marina,6,0,2026-03-25,2026-03-26,2026-03-26,2026-03-27,Done,TASK-161,0,Sim,Nao,2,3,Baixa
+TASK-163,Filtro 'produtos sustentaveis' web (Carlos/E-com) - implementacao,Feature,Marina,6,1,2026-03-23,2026-03-25,2026-03-23,2026-03-26,Done,TASK-066,0,Sim,Nao,5,6,Baixa
+TASK-164,Filtro 'produtos sustentaveis' web (Carlos/E-com) - testes e validacao,Feature,Marina,6,0,2026-03-25,2026-03-26,2026-03-26,2026-03-27,Done,TASK-163,0,Sim,Nao,3,4,Baixa
+TASK-165,Filtro 'produtos sustentaveis' web (Carlos/E-com) - revisao e ajustes,Feature,Marina,6,0,2026-03-26,2026-03-27,2026-03-27,2026-03-29,Done,TASK-164,0,Sim,Nao,2,4,Baixa
+TASK-166,Compare produtos lado a lado (Carlos/E-com) - implementacao,Feature,Marina,6,1,2026-03-23,2026-03-24,2026-03-23,2026-03-25,Done,TASK-036,0,Sim,Nao,5,7,Baixa
+TASK-167,Compare produtos lado a lado (Carlos/E-com) - testes e validacao,Feature,Marina,6,0,2026-03-24,2026-03-25,2026-03-25,2026-03-27,Done,TASK-166,0,Sim,Nao,3,5,Baixa
+TASK-168,Compare produtos lado a lado (Carlos/E-com) - revisao e ajustes,Feature,Marina,6,0,2026-03-25,2026-03-26,2026-03-27,2026-03-28,Done,TASK-167,0,Sim,Nao,2,4,Baixa
+TASK-169,Auditoria LGPD - logs de acesso (Fernando/TI) - implementacao,Feature,Tiago,6,1,2026-03-23,2026-03-24,2026-03-23,2026-03-25,Done,,0,Sim,Nao,5,7,Media
+TASK-170,Auditoria LGPD - logs de acesso (Fernando/TI) - testes e validacao,Feature,Tiago,6,0,2026-03-24,2026-03-25,2026-03-25,2026-03-26,Done,TASK-169,0,Sim,Nao,4,5,Media
+TASK-171,Auditoria LGPD - logs de acesso (Fernando/TI) - revisao e ajustes,Feature,Tiago,6,0,2026-03-25,2026-03-26,2026-03-26,2026-03-27,Done,TASK-170,0,Sim,Nao,3,4,Media
+TASK-172,MIGRACAO EMERGENCIAL Cielo V2 -> V3 (30 dias prazo) - desenvolvimento,Integracao,Tiago,7,5,2026-03-30,2026-04-03,2026-04-01,2026-04-06,Done,TASK-078;TASK-081,1,Nao,Nao,29,41,Critica
+TASK-173,MIGRACAO EMERGENCIAL Cielo V2 -> V3 (30 dias prazo) - testes de integracao,Integracao,Tiago,7,2,2026-04-03,2026-04-05,2026-04-06,2026-04-10,Done,TASK-172,2,Nao,Nao,19,28,Critica
+TASK-174,MIGRACAO EMERGENCIAL Cielo V2 -> V3 (30 dias prazo) - monitoria e alarmes,Integracao,Tiago,7,1,2026-04-05,2026-04-07,2026-04-10,2026-04-13,Done,TASK-173,1,Nao,Nao,16,23,Critica
+TASK-175,App mobile - tela de cashback e historico - implementacao,Feature,Marina,7,2,2026-03-30,2026-04-01,2026-03-30,2026-04-02,Done,TASK-111;TASK-126;TASK-105,0,Nao,Nao,14,20,Alta
+TASK-176,App mobile - tela de cashback e historico - testes e validacao,Feature,Marina,7,1,2026-04-01,2026-04-03,2026-04-02,2026-04-04,Done,TASK-175,1,Nao,Nao,10,13,Alta
+TASK-177,App mobile - tela de cashback e historico - revisao e ajustes,Feature,Marina,7,0,2026-04-03,2026-04-04,2026-04-04,2026-04-06,Done,TASK-176,0,Nao,Nao,8,11,Alta
+TASK-178,Migracao base clientes lote 2 (500K) + reconciliacao - ETL principal,Migracao,Lucas,7,2,2026-03-30,2026-04-02,2026-03-31,2026-04-04,Done,TASK-087,0,Nao,Sim,14,17,Alta
+TASK-179,Migracao base clientes lote 2 (500K) + reconciliacao - validacao de dados,Migracao,Lucas,7,1,2026-04-02,2026-04-04,2026-04-04,2026-04-06,Done,TASK-178,2,Nao,Sim,8,10,Alta
+TASK-180,Migracao base clientes lote 2 (500K) + reconciliacao - plano de rollback,Migracao,Lucas,7,0,2026-04-04,2026-04-05,2026-04-06,2026-04-07,Done,TASK-179,0,Nao,Sim,6,7,Alta
+TASK-181,Tabela transacional - dados financeiros (DW) - implementacao,Feature,Lucas,7,2,2026-04-03,2026-04-05,2026-04-03,2026-04-06,Done,,0,Nao,Nao,9,11,Alta
+TASK-182,Tabela transacional - dados financeiros (DW) - testes e validacao,Feature,Lucas,7,0,2026-04-05,2026-04-07,2026-04-06,2026-04-08,Done,TASK-181,1,Nao,Nao,6,7,Alta
+TASK-183,Tabela transacional - dados financeiros (DW) - revisao e ajustes,Feature,Lucas,7,0,2026-04-07,2026-04-08,2026-04-08,2026-04-10,Done,TASK-182,0,Nao,Nao,5,6,Alta
+TASK-184,Testes E2E checkout (Cypress) - implementacao,Feature,Patricia,7,2,2026-03-30,2026-04-02,2026-03-31,2026-04-04,Done,,0,Nao,Sim,14,20,Alta
+TASK-185,Testes E2E checkout (Cypress) - testes e validacao,Feature,Patricia,7,0,2026-04-02,2026-04-03,2026-04-04,2026-04-06,Done,TASK-184,2,Nao,Sim,10,13,Alta
+TASK-186,Testes E2E checkout (Cypress) - revisao e ajustes,Feature,Patricia,7,0,2026-04-03,2026-04-05,2026-04-06,2026-04-08,Done,TASK-185,0,Nao,Sim,8,11,Alta
+TASK-187,Refator integracao SAP estoque (memory leak) - diagnostico de causa raiz,Bug,Renata,7,1,2026-03-30,2026-03-31,2026-03-30,2026-04-01,Done,TASK-051,0,Nao,Sim,5,7,Alta
+TASK-188,Refator integracao SAP estoque (memory leak) - correcao,Bug,Renata,7,0,2026-03-31,2026-04-02,2026-04-01,2026-04-03,Done,TASK-187,1,Nao,Sim,6,10,Alta
+TASK-189,Refator integracao SAP estoque (memory leak) - teste de regressao,Bug,Renata,7,0,2026-04-02,2026-04-03,2026-04-03,2026-04-05,Done,TASK-188,0,Nao,Sim,5,7,Alta
+TASK-190,Alinhamento sponsor + escalonamento risco Cielo - implementacao,Feature,Roberto,7,1,2026-03-30,2026-04-01,2026-03-30,2026-04-01,Done,,0,Nao,Nao,18,20,Alta
+TASK-191,Alinhamento sponsor + escalonamento risco Cielo - testes e validacao,Feature,Roberto,7,0,2026-04-01,2026-04-02,2026-04-01,2026-04-02,Done,TASK-190,0,Nao,Nao,12,17,Alta
+TASK-192,Alinhamento sponsor + escalonamento risco Cielo - revisao e ajustes,Feature,Roberto,7,0,2026-04-02,2026-04-03,2026-04-02,2026-04-03,Done,TASK-191,0,Nao,Nao,10,12,Alta
+TASK-193,Servico de listagem de lojas + estoque local - implementacao,Feature,Tiago,7,1,2026-04-04,2026-04-06,2026-04-04,2026-04-07,Done,TASK-150,0,Nao,Nao,7,9,Alta
+TASK-194,Servico de listagem de lojas + estoque local - testes e validacao,Feature,Tiago,7,0,2026-04-06,2026-04-07,2026-04-07,2026-04-08,Done,TASK-193,1,Nao,Nao,5,7,Alta
+TASK-195,Servico de listagem de lojas + estoque local - revisao e ajustes,Feature,Tiago,7,0,2026-04-07,2026-04-08,2026-04-08,2026-04-10,Done,TASK-194,0,Nao,Nao,4,6,Alta
+TASK-196,Wishlist no app mobile (Carlos/E-com) - implementacao,Feature,Marina,7,1,2026-04-05,2026-04-07,2026-04-05,2026-04-08,Done,TASK-132,0,Sim,Nao,6,9,Baixa
+TASK-197,Wishlist no app mobile (Carlos/E-com) - testes e validacao,Feature,Marina,7,0,2026-04-07,2026-04-08,2026-04-08,2026-04-09,Done,TASK-196,0,Sim,Nao,4,7,Baixa
+TASK-198,Wishlist no app mobile (Carlos/E-com) - revisao e ajustes,Feature,Marina,7,0,2026-04-08,2026-04-09,2026-04-09,2026-04-11,Done,TASK-197,0,Sim,Nao,4,4,Baixa
+TASK-199,Refinamento UI baseado em testes A/B - implementacao,Feature,Marina,7,0,2026-04-06,2026-04-07,2026-04-06,2026-04-08,Done,,0,Sim,Nao,6,9,Media
+TASK-200,Refinamento UI baseado em testes A/B - testes e validacao,Feature,Marina,7,0,2026-04-07,2026-04-08,2026-04-08,2026-04-10,Done,TASK-199,0,Sim,Nao,4,6,Media
+TASK-201,Refinamento UI baseado em testes A/B - revisao e ajustes,Feature,Marina,7,0,2026-04-08,2026-04-09,2026-04-10,2026-04-11,Done,TASK-200,0,Sim,Nao,4,5,Media
+TASK-202,Webhook para BI (eventos de pedido) - implementacao,Feature,Tiago,7,0,2026-04-06,2026-04-07,2026-04-06,2026-04-08,Done,,0,Sim,Nao,4,3,Baixa
+TASK-203,Webhook para BI (eventos de pedido) - testes e validacao,Feature,Tiago,7,0,2026-04-07,2026-04-08,2026-04-08,2026-04-10,Done,TASK-202,0,Sim,Nao,2,3,Baixa
+TASK-204,Webhook para BI (eventos de pedido) - revisao e ajustes,Feature,Tiago,7,0,2026-04-08,2026-04-09,2026-04-10,2026-04-11,Done,TASK-203,0,Sim,Nao,2,2,Baixa
+TASK-205,Validacao CPF na hora da compra (Fernando/TI) - implementacao,Feature,Tiago,7,0,2026-04-06,2026-04-07,2026-04-06,2026-04-08,Done,TASK-078,0,Sim,Nao,4,5,Media
+TASK-206,Validacao CPF na hora da compra (Fernando/TI) - testes e validacao,Feature,Tiago,7,0,2026-04-07,2026-04-08,2026-04-08,2026-04-09,Done,TASK-205,0,Sim,Nao,2,4,Media
+TASK-207,Validacao CPF na hora da compra (Fernando/TI) - revisao e ajustes,Feature,Tiago,7,0,2026-04-08,2026-04-09,2026-04-09,2026-04-10,Done,TASK-206,0,Sim,Nao,2,3,Media
+TASK-208,Aprovar arquitetura emergencial (decisoes Cielo+SAP) - implementacao,Feature,Renata,8,3,2026-04-13,2026-04-16,2026-04-15,2026-04-19,Done,TASK-165,1,Nao,Nao,22,32,Critica
+TASK-209,Aprovar arquitetura emergencial (decisoes Cielo+SAP) - testes e validacao,Feature,Renata,8,1,2026-04-16,2026-04-18,2026-04-19,2026-04-23,Done,TASK-208,1,Nao,Nao,14,22,Critica
+TASK-210,Aprovar arquitetura emergencial (decisoes Cielo+SAP) - revisao e ajustes,Feature,Renata,8,1,2026-04-18,2026-04-20,2026-04-23,2026-04-25,Done,TASK-209,1,Nao,Nao,12,16,Critica
+TASK-211,Bug fixes em cascata (regressao apos Cielo V3) - diagnostico de causa raiz,Bug,Patricia,8,2,2026-04-13,2026-04-15,2026-04-14,2026-04-17,Done,TASK-165;TASK-174;TASK-138;TASK-081,1,Nao,Sim,11,16,Critica
+TASK-212,Bug fixes em cascata (regressao apos Cielo V3) - correcao,Bug,Patricia,8,1,2026-04-15,2026-04-17,2026-04-17,2026-04-20,Done,TASK-211,2,Nao,Sim,14,22,Critica
+TASK-213,Bug fixes em cascata (regressao apos Cielo V3) - teste de regressao,Bug,Patricia,8,0,2026-04-17,2026-04-19,2026-04-20,2026-04-23,Done,TASK-212,1,Nao,Sim,11,16,Critica
+TASK-214,Performance fix checkout (latencia 3.2s -> 800ms) - diagnostico de causa raiz,Bug,Tiago,8,3,2026-04-13,2026-04-15,2026-04-14,2026-04-17,Done,TASK-165;TASK-078;TASK-081;TASK-057;TASK-153;TASK-174,1,Nao,Sim,11,18,Critica
+TASK-215,Performance fix checkout (latencia 3.2s -> 800ms) - correcao,Bug,Tiago,8,1,2026-04-15,2026-04-17,2026-04-17,2026-04-20,Done,TASK-214,1,Nao,Sim,14,21,Critica
+TASK-216,Performance fix checkout (latencia 3.2s -> 800ms) - teste de regressao,Bug,Tiago,8,1,2026-04-17,2026-04-19,2026-04-20,2026-04-23,Done,TASK-215,1,Nao,Sim,11,16,Critica
+TASK-217,Bug fixes UI app mobile (responsividade) - diagnostico de causa raiz,Bug,Marina,8,1,2026-04-13,2026-04-14,2026-04-13,2026-04-15,Done,TASK-132,0,Nao,Sim,5,7,Alta
+TASK-218,Bug fixes UI app mobile (responsividade) - correcao,Bug,Marina,8,0,2026-04-14,2026-04-16,2026-04-15,2026-04-17,Done,TASK-217,1,Nao,Sim,6,12,Alta
+TASK-219,Bug fixes UI app mobile (responsividade) - teste de regressao,Bug,Marina,8,0,2026-04-16,2026-04-17,2026-04-17,2026-04-19,Done,TASK-218,0,Nao,Sim,5,7,Alta
+TASK-220,Migracao final clientes lote 3 (400K) - ETL principal,Migracao,Lucas,8,1,2026-04-13,2026-04-15,2026-04-13,2026-04-17,Done,TASK-087,0,Nao,Sim,10,12,Alta
+TASK-221,Migracao final clientes lote 3 (400K) - validacao de dados,Migracao,Lucas,8,0,2026-04-15,2026-04-17,2026-04-17,2026-04-19,Done,TASK-220,1,Nao,Sim,6,7,Alta
+TASK-222,Migracao final clientes lote 3 (400K) - plano de rollback,Migracao,Lucas,8,0,2026-04-17,2026-04-18,2026-04-19,2026-04-20,Done,TASK-221,0,Nao,Sim,4,6,Alta
+TASK-223,Testes de carga - descoberta de gargalos DB - implementacao,Feature,Patricia,8,1,2026-04-13,2026-04-15,2026-04-13,2026-04-16,Done,TASK-099,0,Nao,Nao,13,22,Alta
+TASK-224,Testes de carga - descoberta de gargalos DB - testes e validacao,Feature,Patricia,8,0,2026-04-15,2026-04-17,2026-04-16,2026-04-18,Done,TASK-223,2,Nao,Nao,8,13,Alta
+TASK-225,Testes de carga - descoberta de gargalos DB - revisao e ajustes,Feature,Patricia,8,0,2026-04-17,2026-04-18,2026-04-18,2026-04-20,Done,TASK-224,0,Nao,Nao,7,10,Alta
+TASK-226,Retrospectiva tensa + plano emergencial - implementacao,Feature,Roberto,8,1,2026-04-13,2026-04-15,2026-04-13,2026-04-15,Done,,0,Nao,Nao,16,19,Alta
+TASK-227,Retrospectiva tensa + plano emergencial - testes e validacao,Feature,Roberto,8,0,2026-04-15,2026-04-16,2026-04-15,2026-04-16,Done,TASK-226,0,Nao,Nao,11,13,Alta
+TASK-228,Retrospectiva tensa + plano emergencial - revisao e ajustes,Feature,Roberto,8,0,2026-04-16,2026-04-17,2026-04-16,2026-04-17,Done,TASK-227,0,Nao,Nao,9,10,Alta
+TASK-229,Otimizacao queries catalogo (indices novos) - implementacao,Feature,Tiago,8,1,2026-04-18,2026-04-20,2026-04-18,2026-04-21,Done,TASK-033,0,Nao,Sim,6,9,Alta
+TASK-230,Otimizacao queries catalogo (indices novos) - testes e validacao,Feature,Tiago,8,0,2026-04-20,2026-04-21,2026-04-21,2026-04-22,Done,TASK-229,0,Nao,Sim,4,5,Alta
+TASK-231,Otimizacao queries catalogo (indices novos) - revisao e ajustes,Feature,Tiago,8,0,2026-04-21,2026-04-22,2026-04-22,2026-04-24,Done,TASK-230,0,Nao,Sim,4,4,Alta
+TASK-232,Notificacao carrinho abandonado (Beatriz/Mkt) - implementacao,Feature,Tiago,8,0,2026-04-19,2026-04-21,2026-04-19,2026-04-22,Done,TASK-180,0,Sim,Nao,5,7,Media
+TASK-233,Notificacao carrinho abandonado (Beatriz/Mkt) - testes e validacao,Feature,Tiago,8,0,2026-04-21,2026-04-22,2026-04-22,2026-04-23,Done,TASK-232,1,Sim,Nao,4,5,Media
+TASK-234,Notificacao carrinho abandonado (Beatriz/Mkt) - revisao e ajustes,Feature,Tiago,8,0,2026-04-22,2026-04-23,2026-04-23,2026-04-25,Done,TASK-233,0,Sim,Nao,3,4,Media
+TASK-235,Relatorio de comissao das lojas (Carlos/E-com) - implementacao,Feature,Lucas,8,0,2026-04-19,2026-04-21,2026-04-19,2026-04-22,Done,TASK-219,0,Sim,Nao,5,7,Media
+TASK-236,Relatorio de comissao das lojas (Carlos/E-com) - testes e validacao,Feature,Lucas,8,0,2026-04-21,2026-04-22,2026-04-22,2026-04-24,Done,TASK-235,1,Sim,Nao,4,5,Media
+TASK-237,Relatorio de comissao das lojas (Carlos/E-com) - revisao e ajustes,Feature,Lucas,8,0,2026-04-22,2026-04-23,2026-04-24,2026-04-26,Done,TASK-236,0,Sim,Nao,3,4,Media
+TASK-238,Integracao WhatsApp Business (Beatriz/Mkt) - desenvolvimento,Integracao,Tiago,8,1,2026-04-19,2026-04-21,2026-04-19,2026-04-21,Done,,0,Sim,Nao,9,7,Alta
+TASK-239,Integracao WhatsApp Business (Beatriz/Mkt) - testes de integracao,Integracao,Tiago,8,0,2026-04-21,2026-04-23,2026-04-21,,In Progress,TASK-238,2,Sim,Nao,6,3,Alta
+TASK-240,Integracao WhatsApp Business (Beatriz/Mkt) - monitoria e alarmes,Integracao,Tiago,8,0,2026-04-23,2026-04-24,,,To Do,TASK-239,0,Sim,Nao,5,0,Alta
+TASK-241,Campos extras NF-e (FCP-ST e CSOSN) - implementacao,Feature,Lucas,8,0,2026-04-20,2026-04-22,2026-04-20,2026-04-23,Done,TASK-219,0,Sim,Nao,4,5,Alta
+TASK-242,Campos extras NF-e (FCP-ST e CSOSN) - testes e validacao,Feature,Lucas,8,0,2026-04-22,2026-04-23,2026-04-23,2026-04-24,Done,TASK-241,1,Sim,Nao,2,3,Alta
+TASK-243,Campos extras NF-e (FCP-ST e CSOSN) - revisao e ajustes,Feature,Lucas,8,0,2026-04-23,2026-04-24,2026-04-24,2026-04-26,Done,TASK-242,0,Sim,Nao,2,2,Alta
+TASK-244,Dashboard custom Beatriz - vendas Mkt - implementacao,Feature,Lucas,8,0,2026-04-21,2026-04-22,2026-04-21,2026-04-23,Done,TASK-219,0,Sim,Nao,4,5,Baixa
+TASK-245,Dashboard custom Beatriz - vendas Mkt - testes e validacao,Feature,Lucas,8,0,2026-04-22,2026-04-23,2026-04-23,2026-04-24,Done,TASK-244,0,Sim,Nao,2,3,Baixa
+TASK-246,Dashboard custom Beatriz - vendas Mkt - revisao e ajustes,Feature,Lucas,8,0,2026-04-23,2026-04-24,2026-04-24,2026-04-25,Done,TASK-245,0,Sim,Nao,2,2,Baixa
+TASK-247,Modulo de aprovacoes de pedido (workflow B2B) - implementacao,Feature,Renata,9,3,2026-04-27,2026-05-01,2026-04-29,2026-05-03,Done,TASK-210;TASK-240,1,Nao,Nao,25,25,Critica
+TASK-248,Modulo de aprovacoes de pedido (workflow B2B) - testes e validacao,Feature,Renata,9,1,2026-05-01,2026-05-03,2026-05-03,,In Progress,TASK-247,2,Nao,Nao,17,10,Critica
+TASK-249,Modulo de aprovacoes de pedido (workflow B2B) - revisao e ajustes,Feature,Renata,9,1,2026-05-03,2026-05-05,,,To Do,TASK-248,1,Nao,Nao,14,0,Critica
+TASK-250,Conclusao integracao WhatsApp Business - desenvolvimento,Integracao,Tiago,9,2,2026-04-27,2026-04-29,2026-04-28,2026-04-30,Done,TASK-249,0,Nao,Nao,14,13,Alta
+TASK-251,Conclusao integracao WhatsApp Business - testes de integracao,Integracao,Tiago,9,1,2026-04-29,2026-05-01,2026-04-30,,In Progress,TASK-250,2,Nao,Nao,10,6,Alta
+TASK-252,Conclusao integracao WhatsApp Business - monitoria e alarmes,Integracao,Tiago,9,0,2026-05-01,2026-05-02,,,To Do,TASK-251,0,Nao,Nao,8,0,Alta
+TASK-253,Bug critico: pedidos duplicados em concorrencia - diagnostico de causa raiz,Bug,Tiago,9,2,2026-04-27,2026-04-28,2026-04-27,2026-04-29,Done,TASK-126,0,Nao,Sim,7,12,Critica
+TASK-254,Bug critico: pedidos duplicados em concorrencia - correcao,Bug,Tiago,9,0,2026-04-28,2026-04-30,2026-04-29,2026-05-03,Done,TASK-253,2,Nao,Sim,10,16,Critica
+TASK-255,Bug critico: pedidos duplicados em concorrencia - teste de regressao,Bug,Tiago,9,0,2026-04-30,2026-05-01,2026-05-03,2026-05-05,Done,TASK-254,0,Nao,Sim,7,12,Critica
+TASK-256,Data warehouse - schema final + ETL diario - implementacao,Feature,Lucas,9,2,2026-04-27,2026-04-30,2026-04-28,2026-05-01,Done,TASK-219,1,Nao,Sim,11,12,Alta
+TASK-257,Data warehouse - schema final + ETL diario - testes e validacao,Feature,Lucas,9,1,2026-04-30,2026-05-01,2026-05-01,,In Progress,TASK-256,1,Nao,Sim,7,4,Alta
+TASK-258,Data warehouse - schema final + ETL diario - revisao e ajustes,Feature,Lucas,9,0,2026-05-01,2026-05-03,,,To Do,TASK-257,1,Nao,Sim,6,0,Alta
+TASK-259,Testes regressao apos hotfixes - cascata - diagnostico de causa raiz,Bug,Patricia,9,2,2026-04-27,2026-04-29,2026-04-28,2026-04-30,Done,TASK-231,1,Nao,Sim,11,11,Critica
+TASK-260,Testes regressao apos hotfixes - cascata - correcao,Bug,Patricia,9,0,2026-04-29,2026-05-01,2026-04-30,,In Progress,TASK-259,2,Nao,Sim,14,8,Critica
+TASK-261,Testes regressao apos hotfixes - cascata - teste de regressao,Bug,Patricia,9,0,2026-05-01,2026-05-03,,,To Do,TASK-260,1,Nao,Sim,11,0,Critica
+TASK-262,Retro 9 + decisao de congelar escopo - implementacao,Feature,Roberto,9,1,2026-05-04,2026-05-06,2026-05-04,2026-05-06,Done,,0,Nao,Nao,18,16,Alta
+TASK-263,Retro 9 + decisao de congelar escopo - testes e validacao,Feature,Roberto,9,0,2026-05-06,2026-05-07,2026-05-06,,In Progress,TASK-262,0,Nao,Nao,12,7,Alta
+TASK-264,Retro 9 + decisao de congelar escopo - revisao e ajustes,Feature,Roberto,9,0,2026-05-07,2026-05-08,,,To Do,TASK-263,0,Nao,Nao,10,0,Alta
+TASK-265,Hotfix de seguranca - JWT expiration - diagnostico de causa raiz,Bug,Renata,9,1,2026-04-27,2026-04-28,2026-04-27,2026-04-29,Done,TASK-030,0,Nao,Sim,5,8,Critica
+TASK-266,Hotfix de seguranca - JWT expiration - correcao,Bug,Renata,9,0,2026-04-28,2026-04-29,2026-04-29,2026-05-01,Done,TASK-265,2,Nao,Sim,6,10,Critica
+TASK-267,Hotfix de seguranca - JWT expiration - teste de regressao,Bug,Renata,9,0,2026-04-29,2026-04-30,2026-05-01,2026-05-02,Done,TASK-266,0,Nao,Sim,5,8,Critica
+TASK-268,Conversa 1:1 Roberto-Lucas (turnover risk) - implementacao,Feature,Roberto,9,1,2026-05-02,2026-05-03,2026-05-02,2026-05-03,Done,,0,Nao,Nao,4,3,Critica
+TASK-269,Conversa 1:1 Roberto-Lucas (turnover risk) - testes e validacao,Feature,Roberto,9,0,2026-05-03,2026-05-04,2026-05-03,2026-05-04,Done,TASK-268,0,Nao,Nao,2,4,Critica
+TASK-270,Conversa 1:1 Roberto-Lucas (turnover risk) - revisao e ajustes,Feature,Roberto,9,0,2026-05-04,2026-05-04,2026-05-04,2026-05-04,Done,TASK-269,0,Nao,Nao,2,3,Critica
+TASK-271,Otimizacao de busca - relevancia - implementacao,Feature,Tiago,9,1,2026-05-02,2026-05-04,2026-05-02,2026-05-04,Done,TASK-066,0,Nao,Nao,6,9,Media
+TASK-272,Otimizacao de busca - relevancia - testes e validacao,Feature,Tiago,9,0,2026-05-04,2026-05-05,2026-05-04,2026-05-06,Done,TASK-271,0,Nao,Nao,4,5,Media
+TASK-273,Otimizacao de busca - relevancia - revisao e ajustes,Feature,Tiago,9,0,2026-05-05,2026-05-06,2026-05-06,2026-05-07,Done,TASK-272,0,Nao,Nao,4,4,Media
+TASK-274,PIX automatico + conciliacao (Carlos/E-com) - desenvolvimento,Integracao,Renata,9,2,2026-05-03,2026-05-05,,,To Do,TASK-075,0,Sim,Nao,11,0,Alta
+TASK-275,PIX automatico + conciliacao (Carlos/E-com) - testes de integracao,Integracao,Renata,9,0,2026-05-05,2026-05-07,,,To Do,TASK-274,1,Sim,Nao,7,0,Alta
+TASK-276,PIX automatico + conciliacao (Carlos/E-com) - monitoria e alarmes,Integracao,Renata,9,0,2026-05-07,2026-05-08,,,To Do,TASK-275,0,Sim,Nao,6,0,Alta
+TASK-277,Modificar regra de frete gratis (Beatriz/Mkt) - implementacao,Feature,Tiago,9,1,2026-05-04,2026-05-06,2026-05-04,2026-05-06,Done,TASK-132,0,Sim,Nao,5,6,Baixa
+TASK-278,Modificar regra de frete gratis (Beatriz/Mkt) - testes e validacao,Feature,Tiago,9,0,2026-05-06,2026-05-07,2026-05-06,,In Progress,TASK-277,0,Sim,Nao,4,2,Baixa
+TASK-279,Modificar regra de frete gratis (Beatriz/Mkt) - revisao e ajustes,Feature,Tiago,9,0,2026-05-07,2026-05-08,,,To Do,TASK-278,0,Sim,Nao,3,0,Baixa
+TASK-280,Novo campo busca por cor (Beatriz/Mkt) - implementacao,Feature,Marina,9,1,2026-05-05,2026-05-06,,,To Do,TASK-066,0,Sim,Nao,4,0,Baixa
+TASK-281,Novo campo busca por cor (Beatriz/Mkt) - testes e validacao,Feature,Marina,9,0,2026-05-06,2026-05-07,,,To Do,TASK-280,0,Sim,Nao,2,0,Baixa
+TASK-282,Novo campo busca por cor (Beatriz/Mkt) - revisao e ajustes,Feature,Marina,9,0,2026-05-07,2026-05-08,,,To Do,TASK-281,0,Sim,Nao,2,0,Baixa
+TASK-283,Dashboard executivo - Carlos (Carlos/E-com) - implementacao,Feature,Lucas,9,1,2026-05-05,2026-05-06,,,To Do,TASK-219,0,Sim,Nao,5,0,Baixa
+TASK-284,Dashboard executivo - Carlos (Carlos/E-com) - testes e validacao,Feature,Lucas,9,0,2026-05-06,2026-05-07,,,To Do,TASK-283,0,Sim,Nao,3,0,Baixa
+TASK-285,Dashboard executivo - Carlos (Carlos/E-com) - revisao e ajustes,Feature,Lucas,9,0,2026-05-07,2026-05-08,,,To Do,TASK-284,0,Sim,Nao,2,0,Baixa
+TASK-286,Hardening seguranca (pentest + correcoes) - provisionamento,Infraestrutura,Tiago,10,3,2026-05-11,2026-05-13,,,To Do,,0,Nao,Nao,18,0,Critica
+TASK-287,Hardening seguranca (pentest + correcoes) - hardening e seguranca,Infraestrutura,Tiago,10,1,2026-05-13,2026-05-15,,,To Do,TASK-286,0,Nao,Nao,11,0,Critica
+TASK-288,Hardening seguranca (pentest + correcoes) - documentacao,Infraestrutura,Tiago,10,1,2026-05-15,2026-05-16,,,To Do,TASK-287,0,Nao,Nao,7,0,Critica
+TASK-289,Otimizacao performance app mobile - implementacao,Feature,Marina,10,3,2026-05-11,2026-05-13,,,To Do,TASK-132,0,Nao,Nao,14,0,Alta
+TASK-290,Otimizacao performance app mobile - testes e validacao,Feature,Marina,10,1,2026-05-13,2026-05-15,,,To Do,TASK-289,0,Nao,Nao,10,0,Alta
+TASK-291,Otimizacao performance app mobile - revisao e ajustes,Feature,Marina,10,1,2026-05-15,2026-05-16,,,To Do,TASK-290,0,Nao,Nao,8,0,Alta
+TASK-292,Onboarding novo dev de dados (substituto Lucas) - implementacao,Feature,Roberto,10,3,2026-05-11,2026-05-14,,,To Do,,0,Nao,Nao,16,0,Critica
+TASK-293,Onboarding novo dev de dados (substituto Lucas) - testes e validacao,Feature,Roberto,10,1,2026-05-14,2026-05-15,,,To Do,TASK-292,0,Nao,Nao,11,0,Critica
+TASK-294,Onboarding novo dev de dados (substituto Lucas) - revisao e ajustes,Feature,Roberto,10,1,2026-05-15,2026-05-17,,,To Do,TASK-293,0,Nao,Nao,9,0,Critica
+TASK-295,Conclusao migracao Cielo V3 - desenvolvimento,Integracao,Tiago,10,3,2026-05-11,2026-05-13,,,To Do,TASK-165,0,Nao,Nao,14,0,Alta
+TASK-296,Conclusao migracao Cielo V3 - testes de integracao,Integracao,Tiago,10,1,2026-05-13,2026-05-15,,,To Do,TASK-295,0,Nao,Nao,10,0,Alta
+TASK-297,Conclusao migracao Cielo V3 - monitoria e alarmes,Integracao,Tiago,10,1,2026-05-15,2026-05-16,,,To Do,TASK-296,0,Nao,Nao,8,0,Alta
+TASK-298,Testes E2E completos (smoke + regressao) - implementacao,Feature,Patricia,10,3,2026-05-11,2026-05-14,,,To Do,,0,Nao,Nao,16,0,Critica
+TASK-299,Testes E2E completos (smoke + regressao) - testes e validacao,Feature,Patricia,10,1,2026-05-14,2026-05-15,,,To Do,TASK-298,0,Nao,Nao,11,0,Critica
+TASK-300,Testes E2E completos (smoke + regressao) - revisao e ajustes,Feature,Patricia,10,1,2026-05-15,2026-05-17,,,To Do,TASK-299,0,Nao,Nao,9,0,Critica
+TASK-301,Plano de cutover go-live + comunicacao - implementacao,Feature,Roberto,10,2,2026-05-11,2026-05-13,,,To Do,,0,Nao,Nao,14,0,Alta
+TASK-302,Plano de cutover go-live + comunicacao - testes e validacao,Feature,Roberto,10,1,2026-05-13,2026-05-15,,,To Do,TASK-301,0,Nao,Nao,10,0,Alta
+TASK-303,Plano de cutover go-live + comunicacao - revisao e ajustes,Feature,Roberto,10,0,2026-05-15,2026-05-16,,,To Do,TASK-302,0,Nao,Nao,8,0,Alta
+TASK-304,Documentacao tecnica do DW (knowledge transfer) - implementacao,Feature,Lucas,10,2,2026-05-16,2026-05-18,,,To Do,TASK-219,0,Nao,Nao,7,0,Alta
+TASK-305,Documentacao tecnica do DW (knowledge transfer) - testes e validacao,Feature,Lucas,10,1,2026-05-18,2026-05-19,,,To Do,TASK-304,0,Nao,Nao,5,0,Alta
+TASK-306,Documentacao tecnica do DW (knowledge transfer) - revisao e ajustes,Feature,Lucas,10,0,2026-05-19,2026-05-20,,,To Do,TASK-305,0,Nao,Nao,4,0,Alta
+TASK-307,Integracao final BI + relatorios executivos - desenvolvimento,Integracao,Lucas,11,3,2026-05-25,2026-05-28,,,To Do,TASK-219,0,Nao,Nao,13,0,Alta
+TASK-308,Integracao final BI + relatorios executivos - testes de integracao,Integracao,Lucas,11,1,2026-05-28,2026-05-29,,,To Do,TASK-307,0,Nao,Nao,8,0,Alta
+TASK-309,Integracao final BI + relatorios executivos - monitoria e alarmes,Integracao,Lucas,11,1,2026-05-29,2026-05-31,,,To Do,TASK-308,0,Nao,Nao,7,0,Alta
+TASK-310,Ajustes finais regras fiscais - implementacao,Feature,Lucas,11,2,2026-05-25,2026-05-27,,,To Do,TASK-180,0,Nao,Nao,11,0,Alta
+TASK-311,Ajustes finais regras fiscais - testes e validacao,Feature,Lucas,11,1,2026-05-27,2026-05-28,,,To Do,TASK-310,0,Nao,Nao,7,0,Alta
+TASK-312,Ajustes finais regras fiscais - revisao e ajustes,Feature,Lucas,11,0,2026-05-28,2026-05-29,,,To Do,TASK-311,0,Nao,Nao,6,0,Alta
+TASK-313,UAT com usuarios reais (4 lojas piloto) - implementacao,Feature,Patricia,11,5,2026-05-25,2026-05-29,,,To Do,,0,Nao,Nao,25,0,Critica
+TASK-314,UAT com usuarios reais (4 lojas piloto) - testes e validacao,Feature,Patricia,11,2,2026-05-29,2026-05-31,,,To Do,TASK-313,0,Nao,Nao,17,0,Critica
+TASK-315,UAT com usuarios reais (4 lojas piloto) - revisao e ajustes,Feature,Patricia,11,1,2026-05-31,2026-06-02,,,To Do,TASK-314,0,Nao,Nao,14,0,Critica
+TASK-316,Refinamento UX baseado em UAT - implementacao,Feature,Marina,11,3,2026-05-30,2026-06-01,,,To Do,TASK-297,0,Nao,Nao,14,0,Alta
+TASK-317,Refinamento UX baseado em UAT - testes e validacao,Feature,Marina,11,1,2026-06-01,2026-06-03,,,To Do,TASK-316,0,Nao,Nao,10,0,Alta
+TASK-318,Refinamento UX baseado em UAT - revisao e ajustes,Feature,Marina,11,1,2026-06-03,2026-06-04,,,To Do,TASK-317,0,Nao,Nao,8,0,Alta
+TASK-319,Treinamento operacional lojas - implementacao,Feature,Roberto,11,2,2026-05-25,2026-05-27,,,To Do,,0,Nao,Nao,14,0,Alta
+TASK-320,Treinamento operacional lojas - testes e validacao,Feature,Roberto,11,1,2026-05-27,2026-05-29,,,To Do,TASK-319,0,Nao,Nao,10,0,Alta
+TASK-321,Treinamento operacional lojas - revisao e ajustes,Feature,Roberto,11,0,2026-05-29,2026-05-30,,,To Do,TASK-320,0,Nao,Nao,8,0,Alta
+TASK-322,Concluir bugs criticos de antifraude - diagnostico de causa raiz,Bug,Renata,11,3,2026-05-25,2026-05-27,,,To Do,TASK-240,0,Nao,Nao,9,0,Critica
+TASK-323,Concluir bugs criticos de antifraude - correcao,Bug,Renata,11,1,2026-05-27,2026-05-29,,,To Do,TASK-322,0,Nao,Nao,11,0,Critica
+TASK-324,Concluir bugs criticos de antifraude - teste de regressao,Bug,Renata,11,1,2026-05-29,2026-05-30,,,To Do,TASK-323,0,Nao,Nao,8,0,Critica
+TASK-325,Testes de carga (Black Friday-like 50K rps) - implementacao,Feature,Patricia,12,5,2026-06-08,2026-06-12,,,To Do,TASK-099,0,Nao,Nao,25,0,Critica
+TASK-326,Testes de carga (Black Friday-like 50K rps) - testes e validacao,Feature,Patricia,12,2,2026-06-12,2026-06-14,,,To Do,TASK-325,0,Nao,Nao,17,0,Critica
+TASK-327,Testes de carga (Black Friday-like 50K rps) - revisao e ajustes,Feature,Patricia,12,1,2026-06-14,2026-06-16,,,To Do,TASK-326,0,Nao,Nao,14,0,Critica
+TASK-328,Otimizacao queries DB - resultado dos testes - implementacao,Feature,Tiago,12,3,2026-06-12,2026-06-14,,,To Do,TASK-309,0,Nao,Nao,13,0,Alta
+TASK-329,Otimizacao queries DB - resultado dos testes - testes e validacao,Feature,Tiago,12,1,2026-06-14,2026-06-16,,,To Do,TASK-328,0,Nao,Nao,8,0,Alta
+TASK-330,Otimizacao queries DB - resultado dos testes - revisao e ajustes,Feature,Tiago,12,1,2026-06-16,2026-06-17,,,To Do,TASK-329,0,Nao,Nao,7,0,Alta
+TASK-331,Failover e DR (multi-AZ) - provisionamento,Infraestrutura,Tiago,12,3,2026-06-08,2026-06-10,,,To Do,,0,Nao,Nao,16,0,Alta
+TASK-332,Failover e DR (multi-AZ) - hardening e seguranca,Infraestrutura,Tiago,12,1,2026-06-10,2026-06-12,,,To Do,TASK-331,0,Nao,Nao,10,0,Alta
+TASK-333,Failover e DR (multi-AZ) - documentacao,Infraestrutura,Tiago,12,1,2026-06-12,2026-06-13,,,To Do,TASK-332,0,Nao,Nao,6,0,Alta
+TASK-334,Refinamento do modulo de aprovacoes - implementacao,Feature,Renata,12,3,2026-06-08,2026-06-10,,,To Do,TASK-234,0,Nao,Nao,13,0,Alta
+TASK-335,Refinamento do modulo de aprovacoes - testes e validacao,Feature,Renata,12,1,2026-06-10,2026-06-12,,,To Do,TASK-334,0,Nao,Nao,8,0,Alta
+TASK-336,Refinamento do modulo de aprovacoes - revisao e ajustes,Feature,Renata,12,1,2026-06-12,2026-06-13,,,To Do,TASK-335,0,Nao,Nao,7,0,Alta
+TASK-337,Documentacao tecnica de operacao - implementacao,Feature,Roberto,12,2,2026-06-08,2026-06-10,,,To Do,,0,Nao,Nao,14,0,Media
+TASK-338,Documentacao tecnica de operacao - testes e validacao,Feature,Roberto,12,1,2026-06-10,2026-06-12,,,To Do,TASK-337,0,Nao,Nao,10,0,Media
+TASK-339,Documentacao tecnica de operacao - revisao e ajustes,Feature,Roberto,12,0,2026-06-12,2026-06-13,,,To Do,TASK-338,0,Nao,Nao,8,0,Media
+TASK-340,Piloto 1 loja - Sao Paulo (acompanhamento) - implementacao,Feature,Roberto,13,3,2026-06-22,2026-06-26,,,To Do,TASK-297,0,Nao,Nao,14,0,Critica
+TASK-341,Piloto 1 loja - Sao Paulo (acompanhamento) - testes e validacao,Feature,Roberto,13,1,2026-06-26,2026-06-28,,,To Do,TASK-340,0,Nao,Nao,10,0,Critica
+TASK-342,Piloto 1 loja - Sao Paulo (acompanhamento) - revisao e ajustes,Feature,Roberto,13,1,2026-06-28,2026-06-30,,,To Do,TASK-341,0,Nao,Nao,8,0,Critica
+TASK-343,Suporte intensivo piloto (war room) - implementacao,Feature,Patricia,13,3,2026-06-22,2026-06-26,,,To Do,TASK-324,0,Nao,Nao,13,0,Critica
+TASK-344,Suporte intensivo piloto (war room) - testes e validacao,Feature,Patricia,13,1,2026-06-26,2026-06-28,,,To Do,TASK-343,0,Nao,Nao,8,0,Critica
+TASK-345,Suporte intensivo piloto (war room) - revisao e ajustes,Feature,Patricia,13,1,2026-06-28,2026-06-30,,,To Do,TASK-344,0,Nao,Nao,7,0,Critica
+TASK-346,Bug fixes do piloto - diagnostico de causa raiz,Bug,Tiago,13,3,2026-06-24,2026-06-26,,,To Do,TASK-324,0,Nao,Nao,7,0,Critica
+TASK-347,Bug fixes do piloto - correcao,Bug,Tiago,13,1,2026-06-26,2026-06-28,,,To Do,TASK-346,0,Nao,Nao,10,0,Critica
+TASK-348,Bug fixes do piloto - teste de regressao,Bug,Tiago,13,1,2026-06-28,2026-06-30,,,To Do,TASK-347,0,Nao,Nao,7,0,Critica
+TASK-349,Bug fixes UI piloto - diagnostico de causa raiz,Bug,Marina,13,2,2026-06-24,2026-06-26,,,To Do,TASK-324,0,Nao,Nao,5,0,Alta
+TASK-350,Bug fixes UI piloto - correcao,Bug,Marina,13,1,2026-06-26,2026-06-28,,,To Do,TASK-349,0,Nao,Nao,6,0,Alta
+TASK-351,Bug fixes UI piloto - teste de regressao,Bug,Marina,13,0,2026-06-28,2026-06-29,,,To Do,TASK-350,0,Nao,Nao,5,0,Alta
+TASK-352,Rollout 10 lojas (onboarding) - implementacao,Feature,Roberto,14,5,2026-07-06,2026-07-10,,,To Do,TASK-324,0,Nao,Nao,14,0,Critica
+TASK-353,Rollout 10 lojas (onboarding) - testes e validacao,Feature,Roberto,14,2,2026-07-10,2026-07-13,,,To Do,TASK-352,0,Nao,Nao,10,0,Critica
+TASK-354,Rollout 10 lojas (onboarding) - revisao e ajustes,Feature,Roberto,14,1,2026-07-13,2026-07-15,,,To Do,TASK-353,0,Nao,Nao,8,0,Critica
+TASK-355,Suporte L2 + monitoria intensa - implementacao,Feature,Patricia,14,3,2026-07-06,2026-07-10,,,To Do,,0,Nao,Nao,13,0,Critica
+TASK-356,Suporte L2 + monitoria intensa - testes e validacao,Feature,Patricia,14,1,2026-07-10,2026-07-12,,,To Do,TASK-355,0,Nao,Nao,8,0,Critica
+TASK-357,Suporte L2 + monitoria intensa - revisao e ajustes,Feature,Patricia,14,1,2026-07-12,2026-07-14,,,To Do,TASK-356,0,Nao,Nao,7,0,Critica
+TASK-358,Tuning performance baseado em producao - implementacao,Feature,Tiago,14,2,2026-07-08,2026-07-11,,,To Do,,0,Nao,Nao,7,0,Alta
+TASK-359,Tuning performance baseado em producao - testes e validacao,Feature,Tiago,14,1,2026-07-11,2026-07-12,,,To Do,TASK-358,0,Nao,Nao,5,0,Alta
+TASK-360,Tuning performance baseado em producao - revisao e ajustes,Feature,Tiago,14,0,2026-07-12,2026-07-14,,,To Do,TASK-359,0,Nao,Nao,4,0,Alta
+TASK-361,Coleta e analise de dados de uso real - implementacao,Feature,Lucas,14,2,2026-07-08,2026-07-11,,,To Do,TASK-219,0,Nao,Nao,7,0,Alta
+TASK-362,Coleta e analise de dados de uso real - testes e validacao,Feature,Lucas,14,1,2026-07-11,2026-07-12,,,To Do,TASK-361,0,Nao,Nao,5,0,Alta
+TASK-363,Coleta e analise de dados de uso real - revisao e ajustes,Feature,Lucas,14,0,2026-07-12,2026-07-14,,,To Do,TASK-362,0,Nao,Nao,4,0,Alta
+TASK-364,Go-live nacional (80 lojas) + suporte 24h - implementacao,Feature,Roberto,15,5,2026-07-20,2026-07-24,,,To Do,TASK-336,0,Nao,Nao,14,0,Critica
+TASK-365,Go-live nacional (80 lojas) + suporte 24h - testes e validacao,Feature,Roberto,15,2,2026-07-24,2026-07-27,,,To Do,TASK-364,0,Nao,Nao,10,0,Critica
+TASK-366,Go-live nacional (80 lojas) + suporte 24h - revisao e ajustes,Feature,Roberto,15,1,2026-07-27,2026-07-29,,,To Do,TASK-365,0,Nao,Nao,8,0,Critica
+TASK-367,War room go-live + plantao - implementacao,Feature,Patricia,15,3,2026-07-20,2026-07-24,,,To Do,TASK-348,0,Nao,Nao,13,0,Critica
+TASK-368,War room go-live + plantao - testes e validacao,Feature,Patricia,15,1,2026-07-24,2026-07-27,,,To Do,TASK-367,0,Nao,Nao,8,0,Critica
+TASK-369,War room go-live + plantao - revisao e ajustes,Feature,Patricia,15,1,2026-07-27,2026-07-29,,,To Do,TASK-368,0,Nao,Nao,7,0,Critica
+TASK-370,Hotfixes go-live - diagnostico de causa raiz,Bug,Tiago,15,3,2026-07-21,2026-07-23,,,To Do,TASK-348,0,Nao,Nao,7,0,Critica
+TASK-371,Hotfixes go-live - correcao,Bug,Tiago,15,1,2026-07-23,2026-07-27,,,To Do,TASK-370,0,Nao,Nao,10,0,Critica
+TASK-372,Hotfixes go-live - teste de regressao,Bug,Tiago,15,1,2026-07-27,2026-07-29,,,To Do,TASK-371,0,Nao,Nao,7,0,Critica
+TASK-373,Encerramento e licoes aprendidas - implementacao,Feature,Roberto,15,2,2026-07-27,2026-07-29,,,To Do,,0,Nao,Nao,7,0,Media
+TASK-374,Encerramento e licoes aprendidas - testes e validacao,Feature,Roberto,15,1,2026-07-29,2026-07-30,,,To Do,TASK-373,0,Nao,Nao,5,0,Media
+TASK-375,Encerramento e licoes aprendidas - revisao e ajustes,Feature,Roberto,15,0,2026-07-30,2026-07-31,,,To Do,TASK-374,0,Nao,Nao,4,0,Media
+TASK-376,Conclusao modulo de aprovacoes (workflow B2B) - implementacao,Feature,Renata,10,5,2026-05-11,2026-05-18,,,To Do,TASK-217;TASK-218,0,Nao,Nao,36,0,Critica
+TASK-377,Conclusao modulo de aprovacoes (workflow B2B) - testes e validacao,Feature,Renata,10,2,2026-05-18,2026-05-21,,,To Do,TASK-376,0,Nao,Nao,16,0,Alta
+TASK-378,Refinamento arquitetura para go-live (revisao final),Feature,Renata,10,3,2026-05-13,2026-05-20,,,To Do,,0,Nao,Nao,24,0,Alta

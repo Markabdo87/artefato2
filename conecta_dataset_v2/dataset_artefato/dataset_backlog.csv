@@ -1,0 +1,11 @@
+sprint,itens_inicio_sprint,itens_adicionados_durante_sprint,impedimentos_abertos_inicio,impedimentos_resolvidos_durante_sprint
+1,42,0,0,0
+2,42,0,3,3
+3,42,0,6,6
+4,42,0,12,9
+5,45,9,15,9
+6,48,18,21,9
+7,54,12,33,15
+8,57,15,39,12
+9,63,12,48,9
+10,6
