@@ -5,7 +5,7 @@ Esta pasta contém a análise feita sobre o dataset em que o time é Renata, Tia
 
 | Arquivo | Conteúdo |
 |---|---|
-| `Relatorio_Analitico_PM_N2_FINAL.pdf` | Relatório final (11 páginas: corpo nas páginas 1–9, anexos de evidência nas 10–11) |
+| `Relatorio_Analitico_PM_N2_FINAL.pdf` | Relatório final (12 páginas: corpo nas páginas 1–10, anexos de evidência nas 11–12) |
 | `analise_artefato.py` | Script que reproduz todos os números do relatório (Python 3, só biblioteca padrão) |
 | `dataset_artefato/` | Os 4 CSVs originais usados na análise |
 

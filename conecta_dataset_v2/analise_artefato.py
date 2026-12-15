@@ -87,6 +87,15 @@ print("[ritmo das últimas 5 sprints]   ", fmt(monte_carlo(ult5, restante_sp)))
 print("[ritmo das 9 sprints, otimista] ", fmt(monte_carlo(todos, restante_sp)))
 print(f"[levando {corte} SP p/ pós-go-live]", fmt(monte_carlo(ult5, restante_sp - corte)))
 print("[sem repor o Lucas, -1/6]       ", fmt(monte_carlo(ult5, restante_sp, fator=5 / 6)))
+# Corte ampliado: além dos 13 SP, levar o módulo de aprovações B2B (prioridade Crítica: exige aceite do sponsor)
+b2b = [t for t in tarefas if t["status"] != "Done" and "aprovacoes" in t["titulo"]]
+corte_b2b = corte + sum(int(t["story_points"]) for t in b2b)
+print(f"[corte ampliado {corte_b2b} SP (+ B2B)]  ", fmt(monte_carlo(ult5, restante_sp - corte_b2b)), "| tarefas B2B:", [t["task_id"] for t in b2b])
+# Teste de estresse: e se o ritmo continuar no das últimas 3 sprints (22, 19, 16)?
+ult3 = [sp_done[s] for s in range(7, 10)]
+for nome, alvo in [("escopo atual", restante_sp), (f"corte {corte} SP", restante_sp - corte), (f"corte {corte_b2b} SP", restante_sp - corte_b2b), ("corte 39 SP", restante_sp - 39)]:
+    print(f"  [ritmo últimas 3 sprints, {nome:13s}]", fmt(monte_carlo(ult3, alvo)))
+print("  [ritmo últimas 5 sprints, corte 39 SP   ]", fmt(monte_carlo(ult5, restante_sp - 39)))
 
 # variáveis associadas ao atraso
 atr = [(t, (dt(t["data_fim_real"]) - dt(t["data_fim_prevista"])).days) for t in tarefas if t["data_fim_real"]]
@@ -188,3 +197,9 @@ for quem in sorted({pedinte(t) for t in esc}):
     v = sum(num(t["horas_gastas"]) * custo_h[t["responsavel"]] for t in esc if pedinte(t) == quem)
     print(f"  {quem:16s} R${v:,.0f}")
 print("retrabalho por sprint:", [sum(1 for t in tarefas if spr(t) == s and t["retrabalho"] == "Sim") for s in SPRINTS_EXEC])
+print("% de tarefas com retrabalho:", [f"{sum(1 for t in tarefas if spr(t) == s and t['retrabalho'] == 'Sim') / sum(1 for t in tarefas if spr(t) == s):.1%}" for s in SPRINTS_EXEC])
+for v in ("Sim", "Nao"):
+    g = [t for t in tarefas if t["status"] == "Done" and t["mudanca_escopo"] == v]
+    at = sum(1 for t in g if dt(t["data_fim_real"]) > dt(t["data_fim_prevista"]))
+    print(f"mudanca_escopo={v}: {at}/{len(g)} tarefas entregues com atraso ({at / len(g):.1%})")
+
